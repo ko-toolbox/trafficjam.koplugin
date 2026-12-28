@@ -6,7 +6,7 @@ local UIManager      = require("ui/uimanager")
 
 local C_BG    = Blitbuffer.COLOR_WHITE
 local C_FG    = Blitbuffer.COLOR_BLACK
-local C_GRID  = Blitbuffer.COLOR_GRAY_C
+local C_GRID  = Blitbuffer.COLOR_LIGHT_GRAY  -- 0xCC (Blitbuffer has no GRAY_C)
 local C_FLOOR = Blitbuffer.COLOR_WHITE
 
 local N = 6

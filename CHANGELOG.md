@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.5] - 2026-12-28
+
+### Fixed
+- The grid lines are light grey again: they were drawn black, because the
+  grey they named does not exist in KOReader.
+
 ## [1.2.4] - 2026-12-16
 
 ### Changed
